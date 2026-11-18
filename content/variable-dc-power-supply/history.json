@@ -13,7 +13,8 @@
     "High-resolution Dataset of Electric Vehicle Charging Responses Under Varied Power Quality Disturbances - Nature",
     "EEVblog 1780 &#8211; Ledger Hardware Supply Chain Attack Examined",
     "M5Stack PaperDIY Is a 4.7-Inch ESP32-S3 E-Paper Development Board",
-    "Diodes Adds Hall Sensors and IntelliFET Switches for Automotive"
+    "Diodes Adds Hall Sensors and IntelliFET Switches for Automotive",
+    "Solar microinverter testing in a production environment - Solar Power World"
   ],
   "usedKeywords": [
     "how to use SCPI commands to control a DC power supply",
@@ -365,7 +366,12 @@
       "slug": "diodes-adds-hall-sensors-and-intellifet-switches-for-automotive",
       "date": "2026-11-11",
       "source": "Power Electronics News"
+    },
+    {
+      "slug": "solar-microinverter-testing-in-a-production-environment-solar-power-world",
+      "date": "2026-11-18",
+      "source": "Google News — Solar Inverter & MPPT"
     }
   ],
-  "rssSourceIndex": 5
+  "rssSourceIndex": 0
 }
