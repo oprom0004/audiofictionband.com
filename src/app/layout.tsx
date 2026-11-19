@@ -17,6 +17,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="h-full antialiased scroll-behavior-smooth">
+      <head>
+        <script defer src="https://umamimy.vercel.app/script.js" data-website-id="d8d5d5e3-113d-4cea-a562-6c892d23473e" />
+      </head>
       <body className="min-h-screen bg-[#0a0a0c] text-gray-300 font-sans antialiased selection:bg-cyan-500/20 selection:text-cyan-400 flex flex-col justify-between">
         <div className="w-full">
           <Header />
