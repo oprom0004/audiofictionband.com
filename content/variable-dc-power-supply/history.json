@@ -14,7 +14,8 @@
     "EEVblog 1780 &#8211; Ledger Hardware Supply Chain Attack Examined",
     "M5Stack PaperDIY Is a 4.7-Inch ESP32-S3 E-Paper Development Board",
     "Diodes Adds Hall Sensors and IntelliFET Switches for Automotive",
-    "Solar microinverter testing in a production environment - Solar Power World"
+    "Solar microinverter testing in a production environment - Solar Power World",
+    "Best pedalboard power supplies 2026: expert-reviewed power for pedal nerds - Guitar World"
   ],
   "usedKeywords": [
     "how to use SCPI commands to control a DC power supply",
@@ -371,7 +372,12 @@
       "slug": "solar-microinverter-testing-in-a-production-environment-solar-power-world",
       "date": "2026-11-18",
       "source": "Google News — Solar Inverter & MPPT"
+    },
+    {
+      "slug": "best-pedalboard-power-supplies-2026-expert-reviewed-power-for-pedal-nerds-guitar",
+      "date": "2026-12-03",
+      "source": "Google News — DC Power Supply"
     }
   ],
-  "rssSourceIndex": 0
+  "rssSourceIndex": 1
 }
