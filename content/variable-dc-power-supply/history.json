@@ -15,7 +15,8 @@
     "M5Stack PaperDIY Is a 4.7-Inch ESP32-S3 E-Paper Development Board",
     "Diodes Adds Hall Sensors and IntelliFET Switches for Automotive",
     "Solar microinverter testing in a production environment - Solar Power World",
-    "Best pedalboard power supplies 2026: expert-reviewed power for pedal nerds - Guitar World"
+    "Best pedalboard power supplies 2026: expert-reviewed power for pedal nerds - Guitar World",
+    "Taiwan Expands BSMI Inspection for EV and E-Motorcycle Chargers - Global Validity"
   ],
   "usedKeywords": [
     "how to use SCPI commands to control a DC power supply",
@@ -377,7 +378,12 @@
       "slug": "best-pedalboard-power-supplies-2026-expert-reviewed-power-for-pedal-nerds-guitar",
       "date": "2026-12-03",
       "source": "Google News — DC Power Supply"
+    },
+    {
+      "slug": "taiwan-expands-bsmi-inspection-for-ev-and-e-motorcycle-chargers-global-validity",
+      "date": "2026-12-23",
+      "source": "Google News — EV Battery Testing"
     }
   ],
-  "rssSourceIndex": 1
+  "rssSourceIndex": 2
 }
